@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="小烤炉是一家主打手作面包、法式甜点和精品咖啡的本地烘焙店。每日新鲜出炉，可到店选购或提前预订。">
+  <title>小烤炉 | 手作面包与法式甜点</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="小烤炉首页">
+      <span class="brand-mark">烤</span>
+      <span>
+        <strong>小烤炉</strong>
+        <small>Little Oven</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" data-nav>
+      <a href="#signature">招牌</a>
+      <a href="#today">今日推荐</a>
+      <a href="#story">品牌故事</a>
+      <a href="#visit">门店</a>
+      <a class="nav-cta" href="#reserve">预订</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/bakery-hero.png" alt="">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">每日 8:30 新鲜出炉</p>
+        <h1 id="hero-title">把清晨的麦香，留在每一个好好吃饭的时刻。</h1>
+        <p class="hero-copy">小烤炉以天然酵母、发酵黄油和当季水果制作面包与甜点。适合早餐、下午茶，也适合提前预订一份体面的心意。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#today">查看今日推荐</a>
+          <a class="button secondary" href="#reserve">预约到店取</a>
+        </div>
+        <dl class="hero-stats" aria-label="门店亮点">
+          <div>
+            <dt>36h</dt>
+            <dd>低温发酵</dd>
+          </div>
+          <div>
+            <dt>24+</dt>
+            <dd>每日品类</dd>
+          </div>
+          <div>
+            <dt>0</dt>
+            <dd>反式脂肪</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section intro-band" aria-label="店铺承诺">
+      <p>小批量烘焙、当天售卖、不过度甜腻。每一盘出炉前，都要先通过店长的“再来一口”测试。</p>
+      <a href="#story">了解我们</a>
+    </section>
+
+    <section class="section" id="signature" aria-labelledby="signature-title">
+      <div class="section-heading">
+        <p class="eyebrow">Signature</p>
+        <h2 id="signature-title">招牌产品</h2>
+        <p>从工作日早餐到周末聚会，四条产品线覆盖最常见的到店需求。</p>
+      </div>
+      <div class="category-grid">
+        <article class="category-card">
+          <span class="category-icon">01</span>
+          <h3>天然酵母面包</h3>
+          <p>酸种欧包、乡村裸麦、核桃无花果，外壳清脆、内里湿润。</p>
+        </article>
+        <article class="category-card accent-berry">
+          <span class="category-icon">02</span>
+          <h3>季节蛋糕</h3>
+          <p>草莓奶油、伯爵茶栗子、柠檬巴斯克，低甜度更适合分享。</p>
+        </article>
+        <article class="category-card accent-sage">
+          <span class="category-icon">03</span>
+          <h3>黄油可颂</h3>
+          <p>法国发酵黄油开酥，层次轻盈，上午十一点前口感最佳。</p>
+        </article>
+        <article class="category-card accent-cocoa">
+          <span class="category-icon">04</span>
+          <h3>咖啡与饮品</h3>
+          <p>精品美式、燕麦拿铁、手作果茶，为甜点保留干净余味。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section today" id="today" aria-labelledby="today-title">
+      <div class="section-heading">
+        <p class="eyebrow">Fresh Today</p>
+        <h2 id="today-title">今日推荐</h2>
+        <p>建议提前 2 小时预留，热门款午后常常售罄。</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image image-croissant"></div>
+          <div class="product-content">
+            <span>热卖</span>
+            <h3>海盐黄油可颂</h3>
+            <p>外层酥香，内里带轻柔奶油香，搭配热美式刚刚好。</p>
+            <strong>￥18</strong>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image image-tart"></div>
+          <div class="product-content">
+            <span>新品</span>
+            <h3>莓果香草塔</h3>
+            <p>当季莓果、香草卡仕达和杏仁塔壳，清爽不腻。</p>
+            <strong>￥36</strong>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image image-bread"></div>
+          <div class="product-content">
+            <span>主厨</span>
+            <h3>乡村酸种面包</h3>
+            <p>36 小时慢发酵，适合配汤、沙拉或做开放三明治。</p>
+            <strong>￥42</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="story-image">
+        <img src="assets/bakery-hero.png" alt="烘焙柜台上摆放着可颂、面包和莓果甜点">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Our Story</p>
+        <h2 id="story-title">手作不是口号，是每天清晨重复做对的小事。</h2>
+        <p>我们相信好吃的烘焙不需要夸张糖霜。面粉、黄油、发酵时间和烘烤温度，每一项都值得认真对待。小烤炉的菜单会随季节更新，但“当天制作、不过夜售卖”的原则不变。</p>
+        <div class="story-points">
+          <span>法国发酵黄油</span>
+          <span>当季水果</span>
+          <span>天然酵母</span>
+          <span>低甜配方</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="section-heading align-left">
+        <p class="eyebrow">Visit Us</p>
+        <h2 id="visit-title">门店信息</h2>
+        <p>下班路上顺手带一袋早餐，或周末来一杯咖啡慢慢坐。</p>
+      </div>
+      <div class="visit-grid">
+        <article class="info-panel">
+          <h3>小烤炉 · 湖畔店</h3>
+          <dl>
+            <div>
+              <dt>地址</dt>
+              <dd>上海市徐汇区梧桐路 128 号 1F</dd>
+            </div>
+            <div>
+              <dt>营业时间</dt>
+              <dd>周一至周日 08:30 - 20:30</dd>
+            </div>
+            <div>
+              <dt>电话</dt>
+              <dd><a href="tel:021-88001234">021-8800 1234</a></dd>
+            </div>
+            <div>
+              <dt>微信</dt>
+              <dd>LittleOven</dd>
+            </div>
+          </dl>
+        </article>
+        <aside class="hours-card" aria-label="出炉时间">
+          <h3>今日出炉表</h3>
+          <ol>
+            <li><span>08:30</span> 可颂与丹麦</li>
+            <li><span>10:00</span> 酸种面包</li>
+            <li><span>14:00</span> 甜点与切件</li>
+            <li><span>17:30</span> 晚间小面包</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="reserve-copy">
+        <p class="eyebrow">Reserve</p>
+        <h2 id="reserve-title">提前预留，刚好到店取。</h2>
+        <p>留下你想预订的产品和联系方式，我们会在营业时间内确认库存。此表单为静态演示，不会真实发送数据。</p>
+      </div>
+      <form class="reserve-form" novalidate data-reserve-form>
+        <label>
+          姓名
+          <input type="text" name="name" autocomplete="name" placeholder="例如：林小姐" required>
+        </label>
+        <label>
+          手机
+          <input type="tel" name="phone" autocomplete="tel" placeholder="用于确认预订" required pattern="^1[3-9]\d{9}$|^[0-9\\-\\s]{7,}$">
+        </label>
+        <label>
+          想预订什么
+          <textarea name="order" rows="4" placeholder="例如：海盐黄油可颂 6 个，明天上午 10 点取" required></textarea>
+        </label>
+        <button class="button primary" type="submit">提交预订信息</button>
+        <p class="form-message" role="status" data-form-message></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 小烤炉 Little Oven</p>
+    <a href="#top">回到顶部</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
